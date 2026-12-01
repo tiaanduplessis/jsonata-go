@@ -7,6 +7,6 @@
     "check": "node generate-oracle.mjs --check"
   },
   "dependencies": {
-    "jsonata": "2.2.2"
+    "jsonata": "2.3.0"
   }
 }
